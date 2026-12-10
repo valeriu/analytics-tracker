@@ -6,6 +6,7 @@
  * Text Domain: analytics-tracker
  * Domain Path: /languages
  * Version: 3.0.1
+ * Requires at least: 6.0
  * Author: Valeriu Tihai
  * Author URI: https://valeriu.tihai.ca
  * Contributors: valeriutihai
