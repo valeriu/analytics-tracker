@@ -9,6 +9,9 @@
 # WordPress.org assets (handled separately by deploy action)
 .wordpress-org/
 
+# Repository documentation
+/contributors.md
+
 # Legacy assets directory (kept out of release zip if recreated)
 assets/
 
